@@ -1,0 +1,11 @@
+{
+  "name": "nuke-bot",
+  "version": "5.0.0",
+  "description": "Discord Nuke Bot — credit: m3oza",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
